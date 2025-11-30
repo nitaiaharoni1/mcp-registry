@@ -12,7 +12,7 @@ about:
   icon: https://avatars.githubusercontent.com/u/12301619?s=200&v=4
 source:
   project: https://github.com/brave/brave-search-mcp-server
-  commit: 42138c5f768c1a2e2ca5801e52d45ba0868d6c49
+  commit: 0a3debd5dd75e9ef314acbd48cd1002fcd309cea
 config:
   description: Configure the Brave Search API connection
   secrets:
